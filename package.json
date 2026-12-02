@@ -1,0 +1,14 @@
+{
+  "name": "travel-assistant-server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=.env index.js",
+    "start": "node --env-file-if-exists=.env index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0",
+    "@modelcontextprotocol/sdk": "^1.17.0",
+    "express": "^5.1.0"
+  }
+}
